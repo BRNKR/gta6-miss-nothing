@@ -1,4 +1,5 @@
 // Checklist entries, checked against the sources in sources.ts on 3 December 2026.
+// German texts are below, English texts in items.en.ts (same id).
 // IDs are permanent (they are stored in the user's progress and in the share code). Never renumber, only append.
 // deadline = number of the story mission after which the entry is gone (see missions.ts), null = available anytime.
 // check = how well the entry is backed up:
@@ -6,6 +7,8 @@
 //   single     only one source names it
 //   disputed   sources contradict each other (the note says how)
 //   unverified no source could be found in the last check
+
+import { itemsEn } from './items.en.ts';
 
 export type Category = 'car' | 'weapon' | 'money' | 'mission' | 'collectible' | 'hideout' | 'other';
 export type Check = 'confirmed' | 'single' | 'disputed' | 'unverified';
@@ -44,7 +47,7 @@ const r = (
 	find: string,
 	how: string,
 	note = ''
-): Item => ({ id, deadline, cat, check, refs, de: { reward, find, how, note } });
+): Item => ({ id, deadline, cat, check, refs, de: { reward, find, how, note }, en: itemsEn[id] });
 
 export const items: Item[] = [
 	// ---- Chapter 1 ----
