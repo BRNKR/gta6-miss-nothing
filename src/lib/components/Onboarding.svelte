@@ -1,4 +1,5 @@
 <script lang="ts">
+	import Backdrop from './Backdrop.svelte';
 	import Icon from './Icon.svelte';
 	import SpoilerImage from './SpoilerImage.svelte';
 	import { itemPhotos, missionPhotos } from '#lib/photos.ts';
@@ -50,6 +51,7 @@
 </script>
 
 <div class="overlay" role="dialog" aria-modal="true" aria-labelledby="ob-title">
+	<Backdrop />
 	<div class="sheet">
 		<p class="text-sm text-ink-2">{t.obStep(step === 3 && !chapterMissions.length ? 2 : step, totalSteps)}</p>
 
