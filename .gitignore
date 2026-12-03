@@ -25,3 +25,6 @@ vite.config.ts.timestamp-*
 
 # Optimised photos, generated from photos/ on every build
 /src/lib/generated
+
+# Candidate photos for local review, not for publishing (see photos/CANDIDATES.md)
+/photos/_review/
