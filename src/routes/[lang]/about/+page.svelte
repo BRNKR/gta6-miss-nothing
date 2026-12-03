@@ -1,6 +1,6 @@
 <script lang="ts">
 	import { resolve } from '$app/paths';
-	import { photoCount } from '#lib/photos.ts';
+	import { credits, photoCount } from '#lib/photos.ts';
 	import { CHECKS, items } from '#lib/data/items.ts';
 	import { sources } from '#lib/data/sources.ts';
 	import { ui } from '#lib/i18n.ts';
@@ -48,7 +48,7 @@
 
 	<h2 class="mt-10 text-xl font-bold">{t.aboutCreditsTitle}</h2>
 	<p class="mt-2 text-ink-2">{t.aboutCreditsText}</p>
-	<p class="mt-2 text-ink-2">{photoCount > 0 ? t.aboutPhotos(photoCount) : t.aboutNoImages}</p>
+	<p class="mt-2 text-ink-2">{photoCount > 0 ? t.aboutPhotos(photoCount, credits.length) : t.aboutNoImages}</p>
 
 	<h2 class="mt-10 text-xl font-bold">{t.aboutPrivacyTitle}</h2>
 	<p class="mt-2 text-ink-2">{t.storageNote}</p>

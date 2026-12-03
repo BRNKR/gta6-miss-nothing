@@ -3,7 +3,7 @@
 	import SpoilerImage from './SpoilerImage.svelte';
 	import StatusBadge from './StatusBadge.svelte';
 	import { mission } from '#lib/logic.ts';
-	import { itemPhoto } from '#lib/photos.ts';
+	import { itemPhotos } from '#lib/photos.ts';
 	import { source } from '#lib/data/sources.ts';
 	import type { Item } from '#lib/data/items.ts';
 	import type { Lang, UI } from '#lib/i18n.ts';
@@ -27,7 +27,7 @@
 	const tile = $derived(item.deadline === null ? 'var(--color-any)' : `var(--color-ch${mission(item.deadline).ch})`);
 
 	// Safe and keypad codes get their own pill so they are easy to spot while playing.
-	const CODE = /((?:Safe-|Tastenfeld-)?Code \d{4,5})/;
+	const CODE = /((?:Safe-|Tastenfeld-|[Ss]afe |[Kk]eypad )?[Cc]ode \d{4,5})/;
 	const parts = (text: string) => text.split(CODE).map((value, i) => ({ value, code: i % 2 === 1 }));
 </script>
 
@@ -52,7 +52,7 @@
 	<div class="main">
 		<SpoilerImage
 			id="i{item.id}"
-			src={itemPhoto(item.id)}
+			photos={itemPhotos(item.id)}
 			alt={texts.find}
 			kind={item.cat === 'mission' ? 'story' : 'reward'}
 			unlocked={status === 'done'}
@@ -60,6 +60,7 @@
 			icon={item.cat}
 			revealLabel={t.reveal}
 			closeLabel={t.close}
+			{t}
 		/>
 		<div>
 			<p class="reward">{texts.reward}</p>
