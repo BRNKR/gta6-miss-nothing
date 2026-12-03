@@ -48,6 +48,8 @@ Every entry has a `check` field (`confirmed`, `single`, `disputed`, `unverified`
 | Maximum | 3840 × 2160 px and 5 MB per file (larger files only trigger a warning) |
 | File types | .jpg, .jpeg, .png, .webp |
 
+Photos by other people need their written permission or a licence that allows it, and an entry in `photos/credits.json` (author, link, optional licence; format in `photos/README.txt`). The site marks those photos with a footnote (*1) and lists the credits at the bottom of every page. `photos/CANDIDATES.md` lists existing screenshots by others worth asking for. `npm run review` sorts the downloaded candidates in `photos/_review/`, `npm run review:sync` copies the remaining ones into `photos/` (several photos per entry become a gallery: `item-21.jpg`, `item-21-2.jpg`, …).
+
 Without a photo the site shows a tile in the chapter colour. Story photos stay blurred until the visitor reveals them or ticks the mission. After changing entries, `npm run photo-list` regenerates the list.
 
 ## Structure

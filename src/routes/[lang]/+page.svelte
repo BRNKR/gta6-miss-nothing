@@ -3,7 +3,7 @@
 	import ItemRow from '#lib/components/ItemRow.svelte';
 	import Onboarding from '#lib/components/Onboarding.svelte';
 	import SpoilerImage from '#lib/components/SpoilerImage.svelte';
-	import { missionPhoto } from '#lib/photos.ts';
+	import { missionPhotos } from '#lib/photos.ts';
 	import { CATEGORIES, items, type Category } from '#lib/data/items.ts';
 	import { CHAPTERS } from '#lib/data/missions.ts';
 	import { missionName, ui } from '#lib/i18n.ts';
@@ -95,9 +95,6 @@
 	<p class="mt-2 text-ink-2">{t.heroSub(counts.now + counts.later + counts.anytime, counts.done, counts.missed)}</p>
 </section>
 
-{#if lang === 'en' && t.contentLanguageNote}
-	<p class="mt-4 rounded-[10px] border border-line px-3 py-2 text-sm text-ink-2">{t.contentLanguageNote}</p>
-{/if}
 
 <!-- Filters -->
 <section class="mt-6" aria-label={t.filterStatus}>
@@ -136,16 +133,17 @@
 		{@const m = group.n === null ? null : mission(group.n)}
 		<section class="group" class:passed={group.passed}>
 			<header class="group-head">
-				{#if m && missionPhoto(m.n)}
+				{#if m && missionPhotos(m.n).length > 0}
 					<SpoilerImage
 						id="m{m.n}"
-						src={missionPhoto(m.n)}
+						photos={missionPhotos(m.n)}
 						alt={missionName(m, lang)}
 						kind="story"
 						unlocked={group.passed}
 						color="var(--color-ch{m.ch})"
 						revealLabel={t.reveal}
 						closeLabel={t.close}
+						{t}
 					/>
 				{/if}
 				<span class="dot" style:background={m ? `var(--color-ch${m.ch})` : 'var(--color-any)'}></span>

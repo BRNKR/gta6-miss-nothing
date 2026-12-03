@@ -18,7 +18,8 @@ Rules:
   - Without a photo the site shows a tile in the chapter colour (mission number or pictogram).
   - Photos of missions and of entries in the category "Mission" stay blurred on the site until
     the visitor reveals or ticks them. Still, please avoid endings and big plot twists.
-  - Use your own screenshots only.
+  - Photos by other people: only with their written permission or under a licence that allows it
+    (e.g. CC BY). Add the credit to photos/credits.json, see README.txt. Candidates: CANDIDATES.md.
 
 What to capture, by category:
   Mission       a typical scene or the starting point, without spoilers
@@ -30,7 +31,7 @@ What to capture, by category:
   Other         optional
 
 A * marks the photos that add the most (missions, cars, weapons, hideouts).
-Entry titles are in German until the English texts exist.
+Entry titles are in German (English texts: src/lib/data/items.en.ts).
 Total: 13 missions and 84 entries.
 
 

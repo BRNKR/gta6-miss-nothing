@@ -19,7 +19,9 @@
 		"prebuild": "node scripts/photos.mjs",
 		"precheck": "node scripts/photos.mjs",
 		"photos": "node scripts/photos.mjs",
-		"photo-list": "node --experimental-strip-types scripts/photo-list.ts"
+		"photo-list": "node --experimental-strip-types scripts/photo-list.ts",
+		"review": "node scripts/review.mjs",
+		"review:sync": "node scripts/review-sync.mjs"
 	},
 	"devDependencies": {
 		"@fontsource-variable/big-shoulders-display": "^5.3.0",

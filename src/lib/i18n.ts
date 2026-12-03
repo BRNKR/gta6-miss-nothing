@@ -124,9 +124,23 @@ const de = {
 	aboutCodesText: 'Safe-Codes können laut Codex HQ je Spielstand abweichen. Stimmt ein Code nicht, such den Hinweis vor Ort.',
 	aboutUnreachable: 'bei der Prüfung nicht erreichbar',
 	aboutNoImages: 'Noch sind keine Bilder aus dem Spiel eingebunden.',
-	aboutPhotos: (n: number) =>
-		`${n} Screenshots aus Grand Theft Auto VI: eigene Aufnahmen des Betreibers dieser Seite. Die Rechte am Spiel und seinen Inhalten liegen bei Rockstar Games und Take-Two Interactive.`,
-	contentLanguageNote: ''
+	aboutPhotos: (n: number, credited: number) =>
+		`${n} Screenshots aus Grand Theft Auto VI: ${
+			credited === 0
+				? 'eigene Aufnahmen des Betreibers dieser Seite'
+				: credited === n
+					? 'Aufnahmen anderer Spieler und Seiten, mit Nachweis unten auf jeder Seite'
+					: `davon ${credited} von anderen Spielern und Seiten mit Nachweis unten auf jeder Seite, die übrigen eigene Aufnahmen des Betreibers dieser Seite`
+		}. Die Rechte am Spiel und seinen Inhalten liegen bei Rockstar Games und Take-Two Interactive.`,
+	// Credits for photos by other people
+	creditMark: 'Bildnachweis',
+	galleryPrev: 'Vorheriges Bild',
+	galleryNext: 'Nächstes Bild',
+	galleryCount: (i: number, n: number) => `${i} / ${n}`,
+	creditBy: 'Bild:',
+	creditsTitle: 'Bildnachweise',
+	creditsText:
+		'Diese Screenshots stammen von anderen Spielern und Seiten. Sie werden mit deren Genehmigung oder unter der genannten Lizenz gezeigt.'
 };
 
 export type UI = typeof de;
@@ -233,9 +247,21 @@ const en: UI = {
 	aboutCodesText: "According to Codex HQ, safe codes can differ between saves. If a code doesn't work, look for the hint on site.",
 	aboutUnreachable: 'not reachable during the check',
 	aboutNoImages: 'No in-game images are included yet.',
-	aboutPhotos: (n) =>
-		`${n} screenshots from Grand Theft Auto VI, taken by the operator of this site. All rights to the game and its content belong to Rockstar Games and Take-Two Interactive.`,
-	contentLanguageNote: 'The entry texts are still in German. The English version follows.'
+	aboutPhotos: (n, credited) =>
+		`${n} screenshots from Grand Theft Auto VI: ${
+			credited === 0
+				? 'taken by the operator of this site'
+				: credited === n
+					? 'taken by other players and sites, credited at the bottom of every page'
+					: `${credited} of them by other players and sites, credited at the bottom of every page, the rest taken by the operator of this site`
+		}. All rights to the game and its content belong to Rockstar Games and Take-Two Interactive.`,
+	creditMark: 'Image credit',
+	galleryPrev: 'Previous image',
+	galleryNext: 'Next image',
+	galleryCount: (i, n) => `${i} / ${n}`,
+	creditBy: 'Image:',
+	creditsTitle: 'Image credits',
+	creditsText: 'These screenshots were taken by other players and sites. They are shown with their permission or under the licence named.'
 };
 
 export const ui: Record<Lang, UI> = { de, en };

@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { items } from './data/items';
+import { missionSummaries } from './data/mission-summaries';
 import { missions } from './data/missions';
 import { source } from './data/sources';
 import {
@@ -17,6 +18,22 @@ const fresh: Progress = { chapter: 0, missions: [], items: [] };
 const item = (id: number) => items.find((i) => i.id === id)!;
 
 describe('data', () => {
+	it('has a German and an English summary for every deadline mission', () => {
+		for (const n of deadlineNumbers) {
+			expect(missionSummaries[n]?.de, `mission ${n} de`).toBeTruthy();
+			expect(missionSummaries[n]?.en, `mission ${n} en`).toBeTruthy();
+		}
+	});
+
+	it('has an English text for every entry', () => {
+		for (const i of items) {
+			expect(i.en, `item ${i.id}`).toBeDefined();
+			for (const field of ['reward', 'find', 'how'] as const) expect(i.en![field], `item ${i.id} ${field}`).not.toBe('');
+			// A note in one language needs one in the other.
+			expect(Boolean(i.en!.note), `item ${i.id} note`).toBe(Boolean(i.de.note));
+		}
+	});
+
 	it('has 94 missions and 84 entries with unique ids', () => {
 		expect(missions).toHaveLength(94);
 		expect(items).toHaveLength(84);
