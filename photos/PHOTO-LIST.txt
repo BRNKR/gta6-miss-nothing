@@ -1,0 +1,172 @@
+GTA 6: Miss nothing – photo list
+================================
+
+How it works:
+  1. Take a screenshot in the game and copy it to your computer.
+  2. Name the file exactly as listed below and put it into this folder (photos/).
+  3. Upload it. The photo appears automatically the next time the site is built.
+
+Photo format:
+  Aspect ratio   16:9, landscape (the native PS5 and Xbox screenshot format)
+  Recommended    1920 x 1080 px, JPG, under 1 MB
+  Maximum        3840 x 2160 px and 5 MB per file
+  File types     .jpg, .jpeg, .png or .webp (the list says .jpg, "mission-57.png" works too)
+  The site scales every photo down to 1280 px width, so larger files add nothing.
+  Other aspect ratios still work, but the preview tile crops them to 16:9.
+
+Rules:
+  - Without a photo the site shows a tile in the chapter colour (mission number or pictogram).
+  - Photos of missions and of entries in the category "Mission" stay blurred on the site until
+    the visitor reveals or ticks them. Still, please avoid endings and big plot twists.
+  - Use your own screenshots only.
+
+What to capture, by category:
+  Mission       a typical scene or the starting point, without spoilers
+  Car           the vehicle, three-quarter front view
+  Weapon        the weapon in the weapon wheel or in hand
+  Hideout       the building from outside
+  Collectible   the place where it is found
+  Money         optional, for example the location or the buyer
+  Other         optional
+
+A * marks the photos that add the most (missions, cars, weapons, hideouts).
+Entry titles are in German until the English texts exist.
+Total: 13 missions and 84 entries.
+
+
+A. MISSIONS (13)
+----------------
+Shown during onboarding and above the matching group in the list.
+
+[ ] mission-11.jpg    * Chapter 1     Coming Home / Heimkehr
+[ ] mission-17.jpg    * Chapter 1     Swamped / Unter aller Sau
+[ ] mission-18.jpg    * Chapter 1     Don Gone / Don ist weg
+[ ] mission-20.jpg    * Chapter 1     Tourist Trap / Touristenfalle
+[ ] mission-35.jpg    * Chapter 2     Checking Out / Check-out
+[ ] mission-57.jpg    * Chapter 3     The Missing Link / Das fehlende Puzzleteil
+[ ] mission-58.jpg    * Chapter 3     Safe Word / Safeword
+[ ] mission-60.jpg    * Chapter 3     Bricked Up / Ziegelhagel
+[ ] mission-62.jpg    * Chapter 3     The Cartel Heist / Der Kartellüberfall
+[ ] mission-78.jpg    * Chapter 4     Power Play / Machtspiel
+[ ] mission-85.jpg    * Chapter 4     VCIA Takedown / VCIA-Showdown
+[ ] mission-86.jpg    * Chapter 4     Sunset / Sonnenuntergang
+[ ] mission-93.jpg    * Chapter 5     Protective Custody / Schutzhaft
+
+
+B. ENTRIES WITH A DEADLINE (44)
+-------------------------------
+
+Before "Coming Home / Heimkehr", chapter 1
+[ ] item-78.jpg         Other         Halskette für Lucia kaufen (475 $)
+[ ] item-79.jpg         Mission       Besorgungen und Reparaturen vor Lucias Rückkehr
+
+Before "Swamped / Unter aller Sau", chapter 1
+[ ] item-1.jpg          Money         Donnie als Abgabestelle
+
+Before "Don Gone / Don ist weg", chapter 1
+[ ] item-81.jpg       * Weapon        Donnies Revolver im Kofferraum
+
+Before "Tourist Trap / Touristenfalle", chapter 1
+[ ] item-2.jpg          Mission       Shirleys Aufträge ('Get Shirley's Rum', 'Steal the Scooter')
+[ ] item-3.jpg          Mission       'Ring the Bell!' (Cal im Rusty Anchor treffen)
+[ ] item-4.jpg          Money         Geld auf Family Savings einzahlen
+[ ] item-80.jpg         Money         'Find the Lost Drugs' (Donnies verlorene Drogen)
+[ ] item-5.jpg          Other         Jasons Haus in Key Lento
+[ ] item-82.jpg         Collectible   Magazine in Jasons Haus ('Lethal By Design', 'Body Copy')
+[ ] item-6.jpg        * Car           Jasons persönliche Fahrzeuge
+[ ] item-7.jpg          Mission       'Clean Up After Donnie'
+[ ] item-8.jpg          Other         Meditation auf dem Balkon von Jasons Haus
+
+Before "Checking Out / Check-out", chapter 2
+[ ] item-9.jpg          Other         Starlet Motel als Zuhause
+[ ] item-10.jpg         Collectible   Motel-Magazine 'Help Me Help You Help Me' und 'Wizard Wang'
+[ ] item-11.jpg         Collectible   Sammelkarten im Motel (Vicki, Victor Maravilla, Bryson Powers)
+[ ] item-12.jpg         Mission       Vickis privater Tanz im Delights
+[ ] item-13.jpg         Mission       Linda und die überfällige Miete ('Behind on Payments')
+[ ] item-14.jpg         Mission       Wyman auf dem Motel-Parkplatz
+[ ] item-15.jpg         Mission       Optionale Aufgaben in Port Gellhorn ('New Look', 'How Do I Look?', 'Painkiller Supplier')
+
+Before "The Missing Link / Das fehlende Puzzleteil", chapter 3
+[ ] item-17.jpg       * Weapon        Monty's 1992 Pistol
+
+Before "Safe Word / Safeword", chapter 3
+[ ] item-18.jpg       * Weapon        Gil's Kalinga .50
+
+Before "Bricked Up / Ziegelhagel", chapter 3
+[ ] item-19.jpg         Money         Boobies rote Tasche
+
+Before "The Cartel Heist / Der Kartellüberfall", chapter 3
+[ ] item-20.jpg       * Car           Grotti Cheetah 1010 und die fünf Murals
+[ ] item-21.jpg       * Car           Vanessas Growler
+[ ] item-22.jpg         Mission       Halifax ('Dubious Provenance' Teil 2 und 3)
+[ ] item-23.jpg         Mission       Race Against Yago
+[ ] item-24.jpg         Collectible   Magazine in der Bayside-Wohnung ('Passion B.C.', 'Two Pricks in the Bush')
+[ ] item-25.jpg       * Car           Luxusautos vor dem Y Hotel (Vice Beach)
+[ ] item-26.jpg       * Weapon        Bret Vogels Jagdgewehr
+
+Before "Power Play / Machtspiel", chapter 4
+[ ] item-29.jpg         Mission       Bad Driver! (Felipe in Millport finden)
+
+Before "VCIA Takedown / VCIA-Showdown", chapter 4
+[ ] item-30.jpg       * Weapon        Francisco's LMG 6
+
+Before "Sunset / Sonnenuntergang", chapter 4
+[ ] item-31.jpg         Mission       'This Is a Free Call From...' (Pick Up Shayna)
+[ ] item-32.jpg       * Weapon        Pilot Petes Questreihe und KZ-59
+[ ] item-33.jpg       * Car           Gratisautos bei Status Auto Imports (Bayside)
+[ ] item-34.jpg       * Car           Randys Mamba GTC
+[ ] item-35.jpg       * Weapon        Jack Sheepe H&L .38
+[ ] item-36.jpg       * Car           Dre'Quans Geschenk
+[ ] item-83.jpg         Other         Shitzu Typhoon Squalo am Washington Beach
+[ ] item-37.jpg         Money         Geld vor Kap. 5 richtig verteilen
+[ ] item-38.jpg         Other         Manueller Speicherstand vor 'Sunset'
+
+Before "Protective Custody / Schutzhaft", chapter 5
+[ ] item-39.jpg         Other         Sparziel von 2 Mio. $ vor dem Finale
+[ ] item-40.jpg         Money         Abes Gebühr von 150.000 $
+[ ] item-41.jpg         Other         Manuelle Speicherstände vor 'Protective Custody' und vor dem Finale
+
+
+C. ANYTIME (40)
+---------------
+
+[ ] item-16.jpg         Mission       'Collect Chemicals for Kyle' / 'Buddy?'
+[ ] item-28.jpg         Mission       Alien-Träume (geheime Mission)
+[ ] item-42.jpg         Mission       The Final Flush (Dr. Merle)
+[ ] item-43.jpg         Mission       Circles of Hell (geheime Mission)
+[ ] item-44.jpg         Mission       The Backrooms
+[ ] item-45.jpg         Mission       Skunk-Ape-Jagd
+[ ] item-27.jpg       * Car           Paul-Walker-Auto (grüner Penumbra FF von 1997)
+[ ] item-46.jpg       * Car           Andrew Nodes Truffade Thrax
+[ ] item-47.jpg       * Car           Gold Rush Tempesta
+[ ] item-48.jpg       * Car           Purple Drank Emerus
+[ ] item-49.jpg       * Car           Royal Ruby Emerus
+[ ] item-50.jpg       * Car           Anarchist Dominator
+[ ] item-51.jpg       * Car           Drifter Elegy
+[ ] item-52.jpg       * Hideout       Kingpin Bowling (Kolt & Associates)
+[ ] item-53.jpg       * Hideout       La Cascara Motel (Kolt & Associates)
+[ ] item-54.jpg       * Hideout       Brooks Boatworks (Kolt & Associates)
+[ ] item-55.jpg       * Hideout       Stash House (Kolt & Associates)
+[ ] item-56.jpg       * Hideout       Sunrise RV Park (Kingfishers)
+[ ] item-57.jpg       * Hideout       Fishing Shacks (Kingfishers)
+[ ] item-58.jpg       * Hideout       Manatee Motel (Kingfishers)
+[ ] item-59.jpg       * Hideout       M7 Compound / Nova Auto Junkyard
+[ ] item-60.jpg       * Hideout       Weed Grow (M7)
+[ ] item-61.jpg       * Hideout       JanJak's Garage (San4San)
+[ ] item-62.jpg       * Hideout       Sound4Sound Studio (San4San)
+[ ] item-63.jpg       * Hideout       Parlor Apartments (San4San)
+[ ] item-64.jpg       * Hideout       Illegal Sneaker Trade (San4San)
+[ ] item-65.jpg       * Hideout       La Perle Trap House (San4San)
+[ ] item-66.jpg       * Hideout       Casa Guardia (Guardia Brothers)
+[ ] item-67.jpg       * Hideout       Saber Shipping Yard (Guardia Brothers)
+[ ] item-68.jpg       * Hideout       Saber Shipping Facility (Guardia Brothers)
+[ ] item-84.jpg       * Hideout       Leonida Carrier Warehouse
+[ ] item-69.jpg       * Hideout       Hog Stars Garage (Final Chapter)
+[ ] item-70.jpg       * Hideout       Biker-Versteck 'The Thirsty Wolf' (Final Chapter)
+[ ] item-71.jpg         Money         Illegale Betriebe überfallen
+[ ] item-72.jpg         Money         Gestohlene Autos an Moses verkaufen
+[ ] item-73.jpg         Money         Schatztauchen mit Kenton
+[ ] item-74.jpg         Money         Juwelier-Überfälle
+[ ] item-75.jpg         Money         Randys Wunschliste (18 Autos)
+[ ] item-76.jpg         Money         Beute anderer Krimineller abfangen
+[ ] item-77.jpg         Money         Läden überfallen

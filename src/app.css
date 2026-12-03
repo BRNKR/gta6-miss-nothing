@@ -1,0 +1,140 @@
+@import 'tailwindcss';
+@import '@fontsource-variable/big-shoulders-display';
+@import '@fontsource-variable/instrument-sans';
+
+/* Design tokens. The five chapter colours follow a sunset from cobalt to orange:
+   the later in the story a deadline sits, the warmer its colour. Sun yellow is
+   reserved for the one thing that needs attention now. */
+@theme static {
+	--font-display: 'Big Shoulders Display Variable', 'Arial Narrow', sans-serif;
+	--font-sans: 'Instrument Sans Variable', system-ui, sans-serif;
+
+	--color-night: #17153b;
+	--color-panel: #221f52;
+	--color-panel-dim: #1c1a45;
+	--color-line: #3a3670;
+	--color-edge: #5a5596;
+	--color-ink: #f4effa;
+	--color-ink-2: #b9b2da;
+
+	--color-sun: #ffd23f;
+	--color-sun-ink: #3d2e00;
+	--color-any: #7fd8ea;
+	--color-ok: #7be3a4;
+
+	--color-ch1: #4c6fff;
+	--color-ch2: #8b5ce6;
+	--color-ch3: #c94fc0;
+	--color-ch4: #ff5c9a;
+	--color-ch5: #ff9a4d;
+}
+
+html {
+	background: var(--color-night);
+	color: var(--color-ink);
+	font-family: var(--font-sans);
+	color-scheme: dark;
+	-webkit-text-size-adjust: 100%;
+}
+
+body {
+	min-height: 100dvh;
+	line-height: 1.5;
+}
+
+:focus-visible {
+	outline: 2px solid var(--color-sun);
+	outline-offset: 2px;
+	border-radius: 4px;
+}
+
+button,
+summary,
+label {
+	cursor: pointer;
+}
+
+/* Checkbox used for entries and missions */
+.tickbox {
+	appearance: none;
+	flex: none;
+	width: 26px;
+	height: 26px;
+	border: 2px solid var(--color-ink-2);
+	border-radius: 7px;
+	display: inline-grid;
+	place-content: center;
+	cursor: pointer;
+	background: transparent;
+}
+.tickbox:checked {
+	background: var(--color-ok);
+	border-color: var(--color-ok);
+}
+.tickbox:checked::after {
+	content: '';
+	width: 13px;
+	height: 7px;
+	border-left: 3px solid var(--color-night);
+	border-bottom: 3px solid var(--color-night);
+	transform: translateY(-2px) rotate(-45deg);
+}
+.tickbox:disabled {
+	opacity: 0.55;
+	cursor: default;
+}
+
+.chip {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	padding: 6px 12px;
+	border-radius: 999px;
+	border: 1px solid var(--color-edge);
+	font-size: 0.875rem;
+	line-height: 1.25;
+	color: var(--color-ink);
+	background: transparent;
+}
+.chip[aria-pressed='true'] {
+	background: var(--color-ink);
+	border-color: var(--color-ink);
+	color: var(--color-night);
+	font-weight: 600;
+}
+.chip .count {
+	color: var(--color-ink-2);
+	font-variant-numeric: tabular-nums;
+}
+.chip[aria-pressed='true'] .count {
+	color: var(--color-line);
+}
+
+.btn {
+	display: inline-flex;
+	align-items: center;
+	justify-content: center;
+	gap: 8px;
+	padding: 10px 16px;
+	border-radius: 10px;
+	border: 1px solid var(--color-edge);
+	color: var(--color-ink);
+	font-weight: 600;
+	background: transparent;
+}
+.btn-primary {
+	background: var(--color-sun);
+	border-color: var(--color-sun);
+	color: var(--color-sun-ink);
+}
+.btn:disabled {
+	opacity: 0.5;
+	cursor: default;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	* {
+		transition: none !important;
+		animation: none !important;
+	}
+}
